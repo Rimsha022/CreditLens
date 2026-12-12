@@ -1,0 +1,66 @@
+# Data files and database (never upload these)
+home-credit-default-risk/
+data/
+*.csv
+*.zip
+*.parquet
+database/
+*.db
+*.sqlite
+
+# Saved models
+outputs/models/
+
+# Secrets
+kaggle.json
+access_token
+.env
+
+# Local files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+mlruns/
+mlflow.db
+.DS_Store
+
+# Additional protection
+.env.*
+*.xlsx
+*.xls
+*.sqlite3
+*.pkl
+*.joblib
+*.pyc
+Thumbs.db
+node_modules/
+
+# Additional database protection
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Additional local files
+venv/
+.vscode/
+.idea/
+*.log
+
+# Generated tables and personal notes
+outputs/tables/
+outputs/interview_notes.md
+
+# Internal project documentation
+docs/CLAUDE_CODE_PROMPT.md
+docs/PROJECT_PLAN_duplicate.md
+
+# Applicant-specific visualizations
+outputs/charts/16_shap_one_applicant.png
+
+# Generated tables and personal notes
+outputs/tables/
+outputs/interview_notes.md
